@@ -41,3 +41,24 @@ app-example
 # generated native folders
 /ios
 /android
+
+# Dependências
+node_modules/
+*/node_modules/
+
+# Variáveis de ambiente (senhas, chaves de API)
+.env
+*/.env
+
+# Arquivos de build e cache
+.expo/
+dist/
+build/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
